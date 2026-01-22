@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Open World City Drive</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="hud">
+      <div class="row">
+        <span id="wanted">Wanted: 0</span>
+        <span id="time">Day</span>
+        <span id="radio">Radio: Ch1</span>
+        <span id="mode">Mode: Driving</span>
+      </div>
+      <div class="row">
+        <span id="mission">Mission: Free Roam</span>
+        <span id="speed">Speed: 0</span>
+        <span id="health">Health: 100</span>
+        <span id="ammo">Ammo: 24</span>
+        <span id="cash">Cash: $0</span>
+      </div>
+      <div class="row help">
+        <span>Controls: WASD drive/walk, Space brake, Shift boost/run, R radio, T enter/exit car, Click shoot</span>
+        <span>Gamepad: Left stick move, A accelerate/run, B brake, Y exit</span>
+      </div>
+    </div>
+    <div id="notification">Welcome to Neon City. Find the orange checkpoint.</div>
+    <canvas id="minimap" width="180" height="180"></canvas>
+    <div id="loading">Loading city...</div>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
